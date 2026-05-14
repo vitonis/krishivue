@@ -1,0 +1,11 @@
+pest_classes:
+  0: "Healthy"
+  1: "Aphids"
+  2: "Armyworm"
+  3: "Bollworm"
+  4: "Grasshopper"
+  5: "Mites"
+  6: "Thrips"
+  7: "Whitefly"
+  8: "Downy Mildew"
+  9: "Powdery Mildew"

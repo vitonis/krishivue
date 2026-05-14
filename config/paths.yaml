@@ -1,0 +1,28 @@
+data:
+  yield_csv: "data/raw/yield/crop_yield.csv"
+  weather_csv: "data/raw/yield/weather_history.csv"
+
+  pest_images_dir: "data/raw/pests/images"
+  pest_labels_csv: "data/raw/pests/labels.csv"
+
+  ndvi_csv: "data/interim/ndvi_features.csv"
+  field_boundaries: "data/raw/satellite/field_boundaries.geojson"
+
+  recommendation_csv: "data/raw/recommendations/soil_nutrients.csv"
+
+processed:
+  yield_train: "data/processed/yield_train.csv"
+  yield_val: "data/processed/yield_val.csv"
+  yield_test: "data/processed/yield_test.csv"
+
+  pest_metadata: "data/interim/pest_image_metadata.csv"
+
+  reco_train: "data/processed/reco_train.csv"
+  reco_val: "data/processed/reco_val.csv"
+  reco_test: "data/processed/reco_test.csv"
+
+models:
+  xgboost_model: "models/xgboost_yield/model.pkl"
+  efficientnet_model: "models/efficientnet_pest/best_model.pth"
+  randomforest_model: "models/randomforest_recommendation/model.pkl"
+  ndvi_output: "models/ndvi/field_health_outputs.csv"
